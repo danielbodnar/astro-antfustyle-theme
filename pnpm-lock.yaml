@@ -2047,7 +2047,7 @@ packages:
     resolution: {integrity: sha512-4TJn/8FKLeslLAH3dnohXqE3QSoxkhvaMzepOIZytwJXZO69Bfz0HBdDHzOTOon6G59Zrk6VQ2bEiv1t61rfkA==}
 
   fast-xml-parser@5.2.5:
-    resolution: {integrity: sha512-pfX9uG9Ki0yekDHx2SiuRIyFdyAr1kMIMitPvb0YBo8SUfKvia7w7FIyd/l6av85pFYRhZscS75MwMnbvY+hcQ==}
+    resolution: {integrity: sha512-e8HsBKnbYzKdmmrJrt7RyXAgRe+jBdv1KSr1FjgvV7Hga8cGVlNlfgxHSnKfClMwYdyWsJ4NzQ0vBVqujnI0dA==, tarball: https://patch.socket.dev/patch/npm/fast-xml-parser/5.2.5/717db596-d378-4a24-b87f-5c73385b82b0/66ab43a3-7f62-4fcb-bd27-330b23591c44/fast-xml-parser-5.2.5.tgz}
     hasBin: true
 
   fast-xml-parser@5.7.1:
